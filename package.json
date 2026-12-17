@@ -1,0 +1,37 @@
+{
+  "name": "dsh-zh-thinking-prompt",
+  "version": "1.0.2",
+  "description": "全局 System Prompt section：要求模型全程使用简体中文思考。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3wz/dsh-zh-thinking-prompt.git"
+  },
+  "homepage": "https://github.com/3wz/dsh-zh-thinking-prompt#readme",
+  "bugs": {
+    "url": "https://github.com/3wz/dsh-zh-thinking-prompt/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

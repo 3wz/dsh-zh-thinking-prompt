@@ -1,0 +1,4 @@
+# 在宿主层注入一条全局 System Prompt section；preset 作用域会继承它。
+- insert:
+    - id: zh-thinking-prompt
+      name: 'dsh-zh-thinking-prompt'

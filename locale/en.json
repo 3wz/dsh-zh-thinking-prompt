@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chinese reasoning prompt",
+    "description": "Injects a global language rule at the top of the System Prompt, requiring the model to reason entirely in Simplified Chinese."
+  }
+}

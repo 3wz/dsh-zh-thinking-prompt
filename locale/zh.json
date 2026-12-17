@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "中文思考提示段",
+    "description": "在 System Prompt 最前部注入一条全局语言规则，要求模型全程使用简体中文推理。"
+  }
+}
